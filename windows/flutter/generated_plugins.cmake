@@ -5,8 +5,8 @@
 list(APPEND FLUTTER_PLUGIN_LIST
   battery_plus
   connectivity_plus
-  firebase_auth
   firebase_core
+  firebase_auth
 )
 
 list(APPEND FLUTTER_FFI_PLUGIN_LIST
